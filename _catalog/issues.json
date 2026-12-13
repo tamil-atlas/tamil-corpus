@@ -1,0 +1,105 @@
+[
+  {
+    "row": [
+      "330",
+      "சகோதரர் அன்றோ - (அகிலனின் சிறுகதைகள் தொகுப்பு)",
+      "அகிலன்",
+      "சிறுகதைகள் - தொகுப்பு"
+    ],
+    "reason": "unavailable"
+  },
+  {
+    "row": [
+      "463",
+      "திருவிளையாடற் புராணம் /1. மதுரைக் காண்டம்",
+      "பரஞ்சோதி முனிவர்",
+      "புராணம்"
+    ],
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/",
+    "reason": "unsupported link"
+  },
+  {
+    "row": [
+      "499",
+      "ஐந்திணை எழுபது",
+      "மூவாதியர் / அ. நடராசபிள்ளை விளக்க வுரை",
+      "நீதிநெறி – பதினெண்கீழ்க்கணக்கு"
+    ],
+    "reason": "withdrawn"
+  },
+  {
+    "row": [
+      "792",
+      "கம்பன் கண்ட ஆட்சியில் -அரசியல் சமூகம் (சொற்பொழிவு)",
+      "குன்றக்குடி அடிகள்",
+      "ஆராய்ச்சிக் கட்டுரைகள்"
+    ],
+    "url": "https://www.projectmadurai.org/pm_etexts/pdf/pm0792pdf",
+    "candidate": "https://www.projectmadurai.org/pm_etexts/pdf/pm0792.pdf",
+    "reason": "unverified URL correction"
+  },
+  {
+    "row": [
+      "793",
+      "சமுதாய மறுமலர்ச்சி இலக்கியங்கள் (இலக்கியச் சொற்பொழிவுகள்)",
+      "குன்றக்குடி அடிகள்",
+      "ஆராய்ச்சிக் கட்டுரைகள்"
+    ],
+    "url": "https://www.projectmadurai.org/pm_etexts/pdf/pm0793pdf",
+    "candidate": "https://www.projectmadurai.org/pm_etexts/pdf/pm0793.pdf",
+    "reason": "unverified URL correction"
+  },
+  {
+    "row": [
+      "794",
+      "திருவாசகத் தேன்",
+      "குன்றக்குடி அடிகள்",
+      "சமயம் - சைவம், ஆராய்ச்சிக் கட்டுரைகள்"
+    ],
+    "url": "https://www.projectmadurai.org/pm_etexts/pdf/pm0794pdf",
+    "candidate": "https://www.projectmadurai.org/pm_etexts/pdf/pm0794.pdf",
+    "reason": "unverified URL correction"
+  },
+  {
+    "row": [
+      "795",
+      "சிந்தனைத் துளிகள்",
+      "குன்றக்குடி அடிகள்",
+      "ஆராய்ச்சிக் கட்டுரைகள்"
+    ],
+    "url": "https://www.projectmadurai.org/pm_etexts/pdf/pm0795pdf",
+    "candidate": "https://www.projectmadurai.org/pm_etexts/pdf/pm0795.pdf",
+    "reason": "unverified URL correction"
+  },
+  {
+    "row": [
+      "796",
+      "குலோத்துங்கன் பிள்ளைத்தமிழ்",
+      "ஒட்டக்கூத்தர்",
+      "பிரபந்தம் - பிள்ளைத்தமிழ்"
+    ],
+    "url": "https://www.projectmadurai.org/pm_etexts/pdf/pm0796pdf",
+    "candidate": "https://www.projectmadurai.org/pm_etexts/pdf/pm0796.pdf",
+    "reason": "unverified URL correction"
+  },
+  {
+    "row": [
+      "798",
+      "திருவள்ளுவமாலை",
+      "சங்கப் புலவர்கள்",
+      "பிரபந்தம் - மாலை"
+    ],
+    "url": "https://www.projectmadurai.org/pm_etexts/pdf/pm0798,pdf",
+    "candidate": "https://www.projectmadurai.org/pm_etexts/pdf/pm0798.pdf",
+    "reason": "unverified URL correction"
+  },
+  {
+    "row": [
+      "890",
+      "நற்றிணை - ஆங்கில மொழிபெயர்ப்பு, (பாடல்கள் 1-200) naRRiNai - English Translation, verses 1-200",
+      "அ. தட்சிணாமூர்த்தி / A. Dakshinamurthy",
+      "எட்டுத்தொகை, ஆங்கில மொழிபெயர்ப்பு"
+    ],
+    "reason": "withdrawn"
+  }
+]

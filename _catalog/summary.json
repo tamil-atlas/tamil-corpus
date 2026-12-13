@@ -1,0 +1,28 @@
+{
+  "rows": 1266,
+  "unique_urls": 2627,
+  "categories": {
+    "02_Post_Sangam": 55,
+    "04_Devotional": 130,
+    "09_Poetry": 77,
+    "05_Religion_and_Philosophy": 105,
+    "06_Minor_Forms": 419,
+    "12_History_and_Biography": 49,
+    "01_Sangam": 42,
+    "17_General_Literature": 12,
+    "03_Epics": 38,
+    "14_Translations": 6,
+    "07_Grammar_and_Linguistics": 21,
+    "08_Traditional_Knowledge": 12,
+    "10_Fiction": 142,
+    "13_Essays_and_Research": 121,
+    "15_General_Knowledge": 3,
+    "11_Drama_and_Folk": 26,
+    "16_Children": 8
+  },
+  "status": {
+    "ok": 2599,
+    "missing_or_invalid": 28
+  },
+  "index_issues": 10
+}
